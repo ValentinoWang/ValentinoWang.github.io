@@ -148,7 +148,7 @@
 .pj-bars span { font-family: var(--font-mono); font-size: var(--pj-t-2xs); color: var(--muted); padding-top: var(--pj-s1); border-top: 1px solid var(--line); }
 .pj-heat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--pj-r); padding: var(--pj-s4) var(--pj-s5) var(--pj-s3); }
 .pj-heat-head, .pj-heat li { display: grid; grid-template-columns: 9rem minmax(0, 1fr) 4.5rem; column-gap: 14px; align-items: center; }
-.pj-heat .cells { display: grid; grid-template-columns: repeat(17, minmax(0, 1fr)); gap: 3px; }
+.pj-heat .cells { display: grid; grid-template-columns: repeat(18, minmax(0, 1fr)); gap: 3px; }
 .pj-heat-head { font-family: var(--font-mono); color: var(--muted); margin-bottom: var(--pj-s1); }
 .pj-heat-head .cells span { justify-self: center; font-size: var(--pj-t-2xs); white-space: nowrap; }
 .pj-heat-head .tot { text-align: right; font-size: var(--pj-t-2xs); }
